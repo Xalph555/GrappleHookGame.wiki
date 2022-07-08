@@ -1,4 +1,4 @@
-# Proto Upgrade Gun
+# ProtoGunExtension
 
 Main damage and alternative movement ability.
 
